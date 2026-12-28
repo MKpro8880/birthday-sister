@@ -475,7 +475,7 @@
 <script>
   // ---- real birth date/time in IST: Oct 24, 2011 (Turning 15 in Chapter 15) ----
   const IST_OFFSET_MS = (5 * 60 + 30) * 60000;
-  const BIRTH_UTC_MS = Date.UTC(2008, 11, 28, 18, 30, 0); // Oct 24 IST
+  const BIRTH_UTC_MS = Date.UTC(2009, 11, 28, 18, 30, 0); // Oct 24 IST
   const shiftedBirth = new Date(BIRTH_UTC_MS + IST_OFFSET_MS); // read with getUTC* for IST wall-clock parts
 
   function computeParts(){
